@@ -1,0 +1,23 @@
+pkgname=flac-convert
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Convert audio to FLAC and inspect metadata'
+arch=('x86_64' 'aarch64')
+url='https://github.com/fphoenix88888/FlacConvert'
+license=('MIT' 'CC-BY-4.0')
+depends=('qt6-base' 'kwidgetsaddons' 'ffmpeg')
+makedepends=('cmake')
+source=("FlacConvert-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
+# Filled by updpkgsums from the tagged source archive before publication.
+sha256sums=('REPLACE_WITH_RELEASE_SOURCE_SHA256')
+
+build() {
+    cmake -S "FlacConvert-${pkgver}" -B build \
+        -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+    cmake --build build
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build
+    install -Dm644 "FlacConvert-${pkgver}/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

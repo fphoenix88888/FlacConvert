@@ -1,0 +1,5 @@
+/build*/
+*.user
+/packaging/linux/ffmpeg-distribution/
+/.flatpak-builder/
+/packaging/linux/*.external.yml

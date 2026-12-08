@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FlacConvert
+Comment=Convert audio to FLAC
+Exec=flac-convert-gui
+Icon=io.github.fphoenix88888.FlacConvert
+Categories=AudioVideo;Audio;
+Terminal=false

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.fphoenix88888.FlacConvert</id>
+  <name>FlacConvert</name>
+  <summary>Convert audio to FLAC and inspect metadata</summary>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Convert audio files into FLAC using custom profiles. Inspect source metadata and save a JSON backup before conversion.</p>
+  </description>
+  <launchable type="desktop-id">io.github.fphoenix88888.FlacConvert.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+</component>
